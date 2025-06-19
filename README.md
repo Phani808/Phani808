@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 Hey Everyone 👋, I'm Phaneendra Manthena:
 - 🔭 I’m currently working on automating infrastructure, optimizing CI/CD pipelines, and scaling cloud-native apps using AWS, Docker, and Kubernetes.<br>- 🌱 I’m currently learning advanced Kubernetes operations, GitOps practices, and serverless architecture on AWS.<br>- 👯 I’m looking to collaborate on DevOps automation, cloud infrastructure projects, and open-source tools that improve developer workflows.<br>- 🤔 I’m looking for help with contributing to large-scale open-source DevOps projects and refining security practices in multi-cloud environments.<br>- 💬 Ask me about AWS, Terraform, Jenkins, Docker, Kubernetes, Ansible, or anything DevOps!<br>- 📫 How to reach me: mpvarma27@gmail.com<br>
 
 
